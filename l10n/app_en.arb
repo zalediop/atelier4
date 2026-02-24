@@ -1,0 +1,16 @@
+{
+  "@@locale": "en",
+  "appTitle": "My App",
+  "homeTitle": "Home",
+  "welcomeMessage": "Welcome to our application",
+  "signupButton": "Sign up",
+  "inscriptionTitle": "Sign up",
+  "prenomLabel": "First Name",
+  "nomLabel": "Last Name",
+  "emailLabel": "Email",
+  "passwordLabel": "Password",
+  "requiredField": "Required field",
+  "invalidEmail": "Invalid email",
+  "passwordMinimum": "Minimum 6 characters",
+  "signupSuccess": "Sign up successful "
+}
